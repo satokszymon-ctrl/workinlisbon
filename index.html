@@ -29,7 +29,7 @@
   try{
     if(/bot|crawl|spider|lighthouse/i.test(navigator.userAgent)) return;
     var map = {en:'/', it:'/it/', de:'/de/', nl:'/nl/', da:'/da/', no:'/no/', nb:'/no/', nn:'/no/', fr:'/fr/',
-               pl:'https://pracawlizbonie.pl/', uk:'https://pracawlizbonie.pl/ua/', ru:'https://pracawlizbonie.pl/ua/'};
+               pl:'/pl/', uk:'/ua/', ru:'/ua/'};
     var saved = null;
     try{ saved = localStorage.getItem('plw-lang'); }catch(e){}
     var target;
@@ -204,13 +204,15 @@
     <a href="/da/" lang="da" hreflang="da"><svg viewBox="0 0 16 12" aria-hidden="true"><rect width="16" height="12" fill="#C8102E"/><path d="M6 0v12M0 6h16" stroke="#fff" stroke-width="2"/></svg><span>DA</span></a>
     <a href="/no/" lang="no" hreflang="no"><svg viewBox="0 0 16 12" aria-hidden="true"><rect width="16" height="12" fill="#BA0C2F"/><path d="M6 0v12M0 6h16" stroke="#fff" stroke-width="3"/><path d="M6 0v12M0 6h16" stroke="#00205B" stroke-width="1.6"/></svg><span>NO</span></a>
     <a href="/fr/" lang="fr" hreflang="fr"><svg viewBox="0 0 16 12" aria-hidden="true"><rect width="16" height="12" fill="#fff"/><rect width="5.4" height="12" fill="#002395"/><rect x="10.6" width="5.4" height="12" fill="#ED2939"/></svg><span>FR</span></a>
+    <a href="/pl/" lang="pl" hreflang="pl"><svg viewBox="0 0 16 12" aria-hidden="true"><rect width="16" height="6" fill="#fff"/><rect y="6" width="16" height="6" fill="#DC143C"/></svg><span>PL</span></a>
+    <a href="/ua/" lang="uk" hreflang="uk"><svg viewBox="0 0 16 12" aria-hidden="true"><rect width="16" height="6" fill="#005BBB"/><rect y="6" width="16" height="6" fill="#FFD500"/></svg><span>UA</span></a>
   </nav>
   <div class="sun" aria-hidden="true"></div>
   <div class="wrap">
     <div class="eyebrow">Lisbon, work, relocation</div>
-    <h1>Work in Lisbon in your language — with relocation, housing and a signing bonus.</h1>
+    <h1>Work in Lisbon in your language: relocation, housing and a signing bonus.</h1>
     <p class="lede">A real job at an international company in sunny Portugal: customer service, content moderation and other roles for well-known tech brands. The company helps with the move, the paperwork and a place to live.</p>
-    <p class="who">This page is run by me — a Teleperformance employee, not a recruiter or an agency. I refer candidates through the internal referral program: you get a job and support at the start, I get a referral bonus. That's the deal.</p>
+    <p class="who">This page is run by me, a Teleperformance employee, not a recruiter or an agency. I refer candidates through the internal referral program: you get a job (often with a signing bonus too), I get a referral bonus. That's the deal.</p>
   </div>
 </header>
 
@@ -222,9 +224,9 @@
       <div class="card">
         <h3>Main types of roles</h3>
         <ul>
-          <li>Customer service — helping users by email, chat or phone</li>
-          <li>Content moderation — reviewing content on platforms against guidelines, a common start with no experience</li>
-          <li>Technical support — helping with product or account issues</li>
+          <li>Customer service: helping users by email, chat or phone</li>
+          <li>Content moderation: reviewing content on platforms against guidelines, a common start with no experience</li>
+          <li>Technical support: helping with product or account issues</li>
           <li>Plus sales and interpreting roles, depending on current openings</li>
         </ul>
       </div>
@@ -232,7 +234,7 @@
         <h3>What you need</h3>
         <ul>
           <li>18+ and the right to work in the EU</li>
-          <li>A conversational level of a language in demand (Italian, German, Dutch, Danish, Norwegian, Polish or Ukrainian) plus working English — trainings are in English</li>
+          <li>A conversational level of a language in demand (Italian, German, Dutch, Danish, Norwegian, Polish or Ukrainian) plus working English (trainings are in English)</li>
           <li>Basic computer skills and good communication are a plus</li>
           <li>Most roles require no prior experience or degree</li>
         </ul>
@@ -258,9 +260,6 @@
         <span class="pill">On-site (Lisbon, Porto)</span>
       </div>
     </div>
-    <div class="sticky">
-      <p>I'm on a very chill project myself, I only handle emails. Phone support is definitely harder, but it's normal customer service / helpdesk. There are also content moderation projects: you check whether content follows the platform's rules, usually a very calm job.</p>
-    </div>
   </div>
 </section>
 
@@ -271,7 +270,7 @@
     <div class="grid two">
       <div class="card">
         <h3>Relocation support</h3>
-        <p>Teleperformance helps with the move, and also with legal registration in the country and taxes. It can offer a room in a furnished company apartment (kitchen, living room, internet) — utilities covered by the company, 200 € a month for the room deducted from your salary. Usually cheaper than renting on your own.</p>
+        <p>Teleperformance helps with the move, and also with legal registration in the country and taxes. It can offer a room in a furnished company apartment (kitchen, living room, internet). Utilities are covered by the company and the 200 € monthly room cost is deducted from your salary. Usually cheaper than renting on your own.</p>
       </div>
       <div class="card">
         <h3>Or your own place</h3>
@@ -319,7 +318,7 @@
     <h2>Contract and path</h2>
     <div class="steps">
       <div class="step"><div class="n">1</div><p><strong>Training: 4 weeks, in English.</strong> Integration into the team, training on the systems and the client's product, customer-management training for phone, email and chat, then on-the-job practice with a trainer.</p></div>
-      <div class="step"><div class="n">2</div><p><strong>An "uncertain term" contract with a foreseeable duration of 12 months.</strong> You sign it after passing recruitment, with a short probation period at the start.</p></div>
+      <div class="step"><div class="n">2</div><p><strong>A 12-month contract.</strong> You sign it after passing recruitment, with a short probation period at the start. After that it simply gets renewed.</p></div>
       <div class="step"><div class="n">3</div><p><strong>After 2 years, employment becomes a permanent contract.</strong> The standard path.</p></div>
     </div>
   </div>
@@ -391,7 +390,7 @@
   <div class="applymodal-box" role="dialog" aria-modal="true" aria-labelledby="applyModalTitle">
     <button type="button" class="applymodal-close" aria-label="Close" data-close>&times;</button>
     <h3 id="applyModalTitle">Choose the language you want to apply for</h3>
-    <p class="applymodal-sub">You'll be taken to the official Teleperformance recruitment site, in a new tab. Your CV must be in English, regardless of which language you pick.</p>
+    <p class="applymodal-sub">You'll be taken to the official Teleperformance recruitment site, in a new tab. Your CV must be in English, regardless of which language you pick. The recruiter will walk you through the full list of current openings.</p>
     <div class="applymodal-list">
       <a href="https://jobs.teleperformance.pt/recruitment/job-offer/?id=raf-lisbon&amp;src=RAF&amp;referrer=SZOK" target="_blank" rel="noopener">Polski</a>
       <a href="https://jobs.teleperformance.pt/recruitment/job-offer/?id=raf-lisbon&amp;src=RAF&amp;referrer=SZOK" target="_blank" rel="noopener">Українська</a>
@@ -429,7 +428,7 @@
   });
   document.querySelectorAll('.lang a').forEach(function(a){
     a.addEventListener('click', function(){
-      var code = {'/':'en','/it/':'it','/de/':'de','/nl/':'nl','/da/':'da','/no/':'no','/fr/':'fr'}[a.getAttribute('href')];
+      var code = {'/':'en','/it/':'it','/de/':'de','/nl/':'nl','/da/':'da','/no/':'no','/fr/':'fr','/pl/':'pl','/ua/':'ua'}[a.getAttribute('href')];
       if(code){ try{ localStorage.setItem('plw-lang', code); }catch(e){} }
     });
   });

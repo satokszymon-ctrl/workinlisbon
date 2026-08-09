@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://workinlisbon.pl/</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://workinlisbon.pl/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://workinlisbon.pl/it/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://workinlisbon.pl/de/"/>
@@ -11,32 +11,37 @@
     <xhtml:link rel="alternate" hreflang="da" href="https://workinlisbon.pl/da/"/>
     <xhtml:link rel="alternate" hreflang="no" href="https://workinlisbon.pl/no/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://workinlisbon.pl/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://workinlisbon.pl/he/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://pracawlizbonie.pl/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://pracawlizbonie.pl/ua/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://workinlisbon.pl/"/>
   </url>
   <url>
     <loc>https://workinlisbon.pl/it/</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-08-09</lastmod>
   </url>
   <url>
     <loc>https://workinlisbon.pl/de/</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-08-09</lastmod>
   </url>
   <url>
     <loc>https://workinlisbon.pl/nl/</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-08-09</lastmod>
   </url>
   <url>
     <loc>https://workinlisbon.pl/da/</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-08-09</lastmod>
   </url>
   <url>
     <loc>https://workinlisbon.pl/no/</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-08-09</lastmod>
   </url>
   <url>
     <loc>https://workinlisbon.pl/fr/</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-08-09</lastmod>
+  </url>
+  <url>
+    <loc>https://workinlisbon.pl/he/</loc>
+    <lastmod>2026-08-09</lastmod>
   </url>
 </urlset>
